@@ -9,3 +9,4 @@ extend-select = ["I"]
 minversion = "9.0"
 pythonpath = ["src"]
 testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
