@@ -1,0 +1,12 @@
+{
+  "name": "plazma-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "csv-parse": "7.0.3"
+  }
+}
