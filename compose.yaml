@@ -1,0 +1,9 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile
+    environment:
+      APP_MODE: demo
+    ports:
+      - "127.0.0.1:8080:80"
