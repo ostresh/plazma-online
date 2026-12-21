@@ -90,8 +90,9 @@ test('записывает выбор в URL и восстанавливает �
   const invoice = page.getByRole('region', { name: 'Счёт по заявке' });
   await expect(invoice.getByText(formatPrice(13678600), { exact: true })).toBeVisible();
   await expect(invoice.getByText(fixture.invoice.number, { exact: true })).toBeVisible();
-  const originalTotal = invoice.getByText(/подобранные ранее/);
+  const originalTotal = invoice.getByText(/за первые 9 позиций/);
   await expect(originalTotal).toContainText(formatPrice(13178600));
+  await expect(originalTotal).toContainText('Десятая позиция в счёт не входит');
   const last = page.getByRole('row').filter({ hasText: 'DEMO-010' });
   await expect(last.getByText('Тройник ПВХ DN160/110, 45°', { exact: true })).toBeVisible();
   await expect(last.locator('td').nth(2)).toContainText(formatPrice(125000));
