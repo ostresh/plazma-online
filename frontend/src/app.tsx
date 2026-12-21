@@ -18,9 +18,9 @@ function orderMessage(order: Order) {
     case 'processing': return 'Уточняем товары, цены и сроки отгрузки. От вас пока ничего не требуется.'
     case 'partially_matched': {
       const remaining = order.total_count - order.processed_count
-      return (remaining === 1 ? 'Продолжаем подбор оставшейся позиции.' : 'Ещё в работе ' + positions(remaining) + '.') + ' Итог может измениться.'
+      return (remaining === 1 ? 'Продолжаем подбор оставшейся позиции.' : 'Ещё в работе ' + positions(remaining) + '.') + ' Можно скачать счёт на подобранные товары.'
     }
-    case 'completed': return order.invoices.length ? 'Все позиции подобраны. Счёт доступен для скачивания.' : 'Все позиции подобраны.'
+    case 'completed': return order.invoices.length ? 'Все позиции подобраны. Ожидайте отдельный счёт на последнюю позицию.' : 'Все позиции подобраны.'
   }
 }
 

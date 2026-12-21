@@ -125,6 +125,8 @@ details dd { margin: 0; font-size: .8667rem; overflow-wrap: anywhere; }
   .page-header { display: grid; align-items: start; gap: 14px; margin-bottom: 16px; }
   h1 { font-size: 1.8667rem; line-height: 1.21; }
   .order-status { margin-top: 8px; }
+  .progress-title { font-size: 1.25rem; margin-top: 12px; }
+  .scenario-input select { width: 100%; }
   .order-layout { gap: 16px; }
   .panel { padding: 16px; }
   .steps { display: grid; grid-template-columns: 1fr; gap: 11px; margin-top: 16px; }
